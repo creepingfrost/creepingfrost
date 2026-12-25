@@ -1,4 +1,4 @@
-<div align="center">h5n2
+<div align="center">h5n1
 Security Research · Threat Hunting · Open Source
 I investigate how software fails, validate security findings, and build practical tools that make systems safer.
 <p>
@@ -14,6 +14,8 @@ I investigate how software fails, validate security findings, and build practica
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=222222" alt="Linux" />
   <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="(https://img.shields.io/badge/ollama-%23000000.svg?style=for-the-badge&logo=ollama&logoColor=white)
+  <img src="(https://img.shields.io/badge/Qwen-%236950EF.svg?style=for-the-badge&logo=qwen&logoColor=white)
 </p></div>About
 My work sits at the intersection of threat hunting, application security, and defensive engineering.
 
@@ -27,7 +29,7 @@ Threat Intelligence	IOC analysis, evidence handling, enrichment, and MITRE ATT&C
 Security Tooling	Python and PowerShell utilities, repeatable workflows, and local-first analysis
 Open Source	Reviewing projects, reproducing bugs, writing regression tests, and contributing focused fixes
 Responsible Disclosure	Validating impact, respecting scope, and communicating findings clearly
-Featured project
+Currently a private project, but I'm preparing it for an open-source release.🚀
 🧬 H5N1.Ps1
 Cyber Threat Intelligence & Repository Security Assessment
 
