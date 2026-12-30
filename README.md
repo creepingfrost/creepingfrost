@@ -11,7 +11,7 @@ I investigate how software fails, validate security findings, and build practica
   <img src="https://img.shields.io/badge/Focus-Security_Research-2563eb?style=for-the-badge" alt="Security Research" />
   <img src="https://img.shields.io/badge/Focus-CTI-0f766e?style=for-the-badge" alt="Cyber Threat Intelligence" />
   <img src="https://img.shields.io/badge/Community-Open_Source-374151?style=for-the-badge" alt="Open Source" />
-  <img src="https://img.shields.io/badge/Project-Private%20%7C%20Preparing%20for%20Open%20Source-6b7280?style=for-the-badge" alt="Private project preparing for open-source release" />
+  
 </p>
 
 <p>
